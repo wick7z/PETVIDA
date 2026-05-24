@@ -1,0 +1,31 @@
+/*ativando o menu*/
+
+function mostrarMenu() {
+    $('header nav#nav-esq ul#menu-principal').css('display', 'flex');
+    $('header nav#nav-esq ul#menu-principal').addClass('abrir-menu');
+
+
+    $('header nav#nav-esq ul#icone-menu li#menu').css('display', 'none');
+    $('header nav#nav-esq ul#icone-menu li#menuX').css('display', 'flex');
+}
+
+function esconderMenu() {
+    $('header nav#nav-esq ul#menu-principal').css('display', 'none');
+    $('header nav#nav-esq ul#menu-principal').removeClass('abrir-menu');
+    
+
+    $('header nav#nav-esq ul#icone-menu li#menu').css('display', 'flex');
+    $('header nav#nav-esq ul#icone-menu li#menuX').css('display', 'none');
+}
+
+let controle = true; 
+  
+$('header nav#nav-esq ul#icone-menu').click(function() {
+    if (controle == true) {
+        mostrarMenu();
+        controle = false;
+    } else { 
+        esconderMenu();
+        controle = true;
+    }
+});

@@ -1,0 +1,56 @@
+@media screen and (max-width: 630px) {
+    @keyframes menuFadeInRight {
+        from {
+            opacity: 0;
+            transform: translateX(100%);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+   /*menu hamburguer*/
+    header nav#nav-esq {
+       justify-content: space-between;
+    }
+
+    header nav#nav-esq ul#icone-menu {
+        display: flex;
+    }
+
+
+    header nav#nav-esq ul#icone-menu li#menuX {
+        display: none;
+    }
+
+    /*menu*/
+    
+    header nav#nav-esq ul#menu-principal {
+        flex-direction: column;
+        width: 80%;
+        height: 85vh;
+        background: linear-gradient(180deg, rgba(226, 17, 226, 0.25) 0%, rgba(14, 85, 81, 0.25) 100%);
+        padding-top: 0.5rem; 
+
+        position: absolute;
+        top: 9.3rem;
+        right: 0;
+        z-index: 999;
+
+        display: none;
+    }
+
+    header nav#nav-esq ul#menu-principal.abrir-menu {
+        animation: menuFadeInRight 0.8s ease;
+    }
+
+     header nav#nav-esq ul#menu-principal li {
+        margin: .5rem;
+        margin-left: 1rem;
+}
+        header nav#nav-esq ul#menu-principal li a {
+            font-size: 120%;
+        }
+}
